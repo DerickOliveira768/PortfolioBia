@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lanchonete</title>
+</head>
+<body>
+    <meta charset="UTF-8">
+
+<script>
+let pedido;
+let lanche;
+let bebida;
+let precoL = 0;
+let precoB = 0;
+
+pedido = prompt("Tecle Enter para pedir e (n) para sair");
+
+document.write("<h2>Burguer </h2><br>");
+
+while (pedido === ""){
+
+    lanche = prompt(
+        "Qual o seu lanche?\n" +
+        "1 - X Burguer\n" +
+        "2 - X Churrasco\n" +
+        "3 - Americano\n" +
+        "4 - Quarteirão Feliz\n" +
+        "5 - Finalizar/Sair"
+    );
+
+    if(lanche == "1"){
+        document.write("X Burguer - R$20,00<br>");
+        precoL += 20;
+    }else if(lanche == "2"){
+        document.write("X Churrasco - R$25,00<br>");
+        precoL += 25;
+    }else if(lanche == "3"){
+        document.write("Americano - R$20,00<br>");
+        precoL += 20;
+    }else if(lanche == "4"){
+        document.write("Quarteirão Feliz - R$30,00<br>");
+        precoL += 30;
+    }
+
+    bebida = prompt(
+        "Qual a sua bebida?\n" +
+        "1 - Coca Cola\n" +
+        "2 - Pepsi\n" +
+        "3 - Guaraná\n" +
+        "4 - Soda\n" +
+        "5 - Voltar ao menu"
+    );
+
+    if(bebida == "1"){
+        document.write("Coca Cola - R$6,00<br>");
+        precoB += 6;
+    }else if(bebida == "2"){
+        document.write("Pepsi - R$6,00<br>");
+        precoB += 6;
+    }else if(bebida == "3"){
+        document.write("Guaraná - R$5,00<br>");
+        precoB += 5;
+    }else if(bebida == "4"){
+        document.write("Soda - R$5,00<br>");
+        precoB += 5;
+    }
+
+    document.write("<br>");
+
+    pedido = prompt("Tecle Enter para pedir mais e (n) para sair");
+}
+
+document.write("####################<br>");
+document.write("Total: R$" + (precoL + precoB));
+</script>
+</body>
+</html>

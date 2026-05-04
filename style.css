@@ -1,0 +1,89 @@
+body{
+    background-color: rgb(255, 211, 218);
+}
+
+.sobre {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffacc0;
+    padding: 60px;
+    border-radius: 10px;
+    margin: 40px 60px 0px 60px; 
+}
+.logo{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.parte a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #000000;
+    font-size: 20px;
+}
+
+.sobre-texto {
+    margin-top: 30px;
+}
+
+.sobre h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.sobre p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.projetos {
+    display: flex;
+    flex-direction: column;
+    background-color: pink;
+    padding: 40px;
+    border-radius: 10px;
+    margin: 0px 60px; 
+    justify-content: space-between;
+    gap: 20px; 
+    flex-wrap: wrap; 
+
+}
+.botao{
+    background-color: pink; 
+    color: white; 
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 8px; 
+    cursor: pointer;
+    text-decoration: none;
+}
+
+
+.projetostexto {
+    margin-top: 30px;
+    background-color: #ffa2cd; 
+    padding: 20px;
+    border-radius: 15px;
+    width: 30%; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+.contato {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffa2cd;
+    padding: 5px;
+    border-radius: 10px;
+    margin: 0px 60px; 
+    justify-content: space-between;
+    gap: 20px; 
+    flex-wrap: wrap; 
+
+}

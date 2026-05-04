@@ -1,0 +1,38 @@
+body{
+    text-align: center;
+    background-color :rgb(78, 85, 87);
+    color: powderblue;
+}
+input{
+    text-align: center;
+}
+.botao{
+    background-color: powderblue; 
+    height: 30px;
+    width: 100px;
+    color: azure;
+    border: 0cap;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+.botao:hover{
+    background-color: aqua;
+    color:black;
+
+}
+
+.corpo {
+    background-color: cyan;
+    text-align: center;
+    color: white;
+}
+
+#Erro {
+    color: blue;
+}
+
+label {
+    color:powderblue;
+}
+
